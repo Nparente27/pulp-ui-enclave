@@ -149,6 +149,7 @@ export const Paths = {
       edit: '/file/repositories/edit/:name',
       list: '/file/repositories',
     },
+    content: { list: '/file/files' },
   },
   meta: {
     about: '/about',

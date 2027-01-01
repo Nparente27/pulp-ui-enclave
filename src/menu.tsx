@@ -114,6 +114,9 @@ function standaloneMenu() {
       menuItem(t`Remotes`, {
         url: formatPath(Paths.file.remote.list),
       }),
+      menuItem(t`Files`, {
+        url: formatPath(Paths.file.content.list),
+      }),
     ]),
     menuSection(
       'Pulp Python',
