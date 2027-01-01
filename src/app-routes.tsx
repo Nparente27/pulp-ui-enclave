@@ -71,6 +71,7 @@ import {
   UserList,
   UserProfile,
 } from 'src/containers';
+import FileContentList from 'src/containers/file/file-list';
 import RPMRemoteDetail from 'src/containers/rpm-remote/detail';
 import RPMRemoteEdit from 'src/containers/rpm-remote/edit';
 import RPMRemoteList from 'src/containers/rpm-remote/list';
@@ -205,6 +206,10 @@ const routes: IRouteConfig[] = [
   {
     component: DebRepositoryList,
     path: Paths.deb.repository.list,
+  },
+  {
+    component: FileContentList,
+    path: Paths.file.content.list,
   },
   {
     component: FileRemoteDetail,
